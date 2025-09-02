@@ -1,0 +1,576 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+:root {
+  --primary-color: rgb(29, 29, 134);
+  --secondary-color: #a3c2f9;
+  --dark-color: rgb(23, 23, 54);
+  --light-color: #fff;
+}
+body {
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* --- SECTION 1 HERO --- */
+.sec-1 {
+  background-image: url(istockphoto-1274689465-612x612.webp);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  color: var(--light-color);
+  background-position: center;
+}
+header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 100px;
+}
+.logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+}
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+.logo-text {
+  font-size: 30px;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  font-size: 20px;
+  align-items: center;
+}
+nav a {
+  text-decoration: none;
+  color: var(--light-color);
+}
+.btn {
+  padding: 5px 50px;
+  border-radius: 2px;
+  background-color: transparent;
+  color: var(--light-color);
+  border: 1px solid var(--light-color);
+  cursor: pointer;
+}
+
+.harmburger {
+  display: none;
+}
+
+.hero {
+  padding: 50px 0 0 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 50px;
+}
+.hero h1 {
+  font-size: 40px;
+}
+.hero p {
+  font-size: 18px;
+  padding-right: 500px;
+}
+.hero-btn {
+  padding: 10px 40px;
+  border-radius: 2px;
+  background-color: var(--primary-color);
+  color: var(--light-color);
+  border: none;
+  cursor: pointer;
+}
+
+/* --- SECTION 2 ABOUT US --- */
+.about-us-section {
+  display: flex;
+  flex-direction: row;
+  margin: 50px;
+  height: 70vh;
+  gap: 30px;
+  align-items: center;
+}
+.about-us-img {
+  width: 30%;
+}
+.about-us {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+}
+.about-us h2 {
+  font-size: 18px;
+  color: var(--primary-color);
+}
+.about-us-txt {
+  font-size: 35px;
+  text-transform: capitalize;
+  color: var(--dark-color);
+  font-weight: 900;
+}
+.about-us-note {
+  font-size: 20px;
+  font-weight: 600;
+}
+.physical,
+.learn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.physical p,
+.learn p {
+  font-size: 18px;
+  font-weight: 700;
+}
+.out-pipe {
+  background-color: lightgray;
+  width: 100%;
+  height: 10px;
+  border-radius: 5px;
+}
+.in-pipe {
+  height: 10px;
+  border-radius: 5px;
+}
+.blue {
+  background-color: blue;
+  width: 91%;
+}
+.aqua {
+  background-color: aqua;
+  width: 80%;
+}
+.about-us button {
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  background-color: var(--primary-color);
+  color: var(--light-color);
+  cursor: pointer;
+}
+
+/* --- SECTION 3 OUR PROJECT --- */
+.our-project {
+  background-color: var(--secondary-color);
+  text-align: center;
+  padding: 50px 0;
+}
+.our-project h3 {
+  padding-top: 20px;
+  color: var(--light-color);
+}
+.our-project h2 {
+  color: var(--light-color);
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+.our-project img {
+  width: 25%;
+  margin: 20px;
+}
+.our-project :hover {
+  scale: 1.05;
+  transition: all 0.5s ease-in-out;
+}
+.pic-2,
+.img-2 {
+  height: auto;
+}
+
+/* --- SECTION 4 STUDENT COUNT --- */
+.sec-4 {
+  background-image: url(istockphoto-2175373396-612x612.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 50vh;
+  margin: 100px;
+  padding: 100px 0;
+  text-align: center;
+  color: var(--light-color);
+}
+.sec-4 h2 {
+  font-size: 50px;
+  padding-bottom: 10px;
+}
+.sec-4 p {
+  margin: 0 auto;
+  font-size: 16px;
+  max-width: 600px;
+}
+
+/* --- SECTION 00 & 5 SERVICES --- */
+.sec-00 {
+  background-color: var(--secondary-color);
+  text-align: center;
+  color: var(--light-color);
+  padding: 20px 0;
+}
+.sec-00 h6 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+.sec-00 h3 {
+  font-size: 24px;
+}
+.sec-5 {
+  background-image: url(istockphoto-2173777606-612x612.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+  padding: 30px 50px;
+}
+.sec-5 div {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  background-color: var(--light-color);
+  text-align: center;
+}
+.sec-5 h2 {
+  font-size: 20px;
+}
+.sec-5 p {
+  font-size: 14px;
+}
+.sec-5 button {
+  padding: 8px 16px;
+  border-radius: 30px;
+  border: none;
+  background-color: var(--primary-color);
+  color: var(--light-color);
+  cursor: pointer;
+}
+.sec-5 :hover {
+  scale: 1.05;
+  transition: all 0.5s ease-in-out;
+}
+
+/* --- SECTION 01 ADDITIONAL SERVICES --- */
+.sec-01 {
+  background-color: var(--secondary-color);
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  padding: 30px 50px;
+}
+.sec-01 div {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  background-color: var(--light-color);
+  text-align: center;
+}
+.sec-01 h2 {
+  font-size: 20px;
+}
+.sec-01 p {
+  font-size: 14px;
+}
+.sec-01 button {
+  padding: 8px 16px;
+  border-radius: 30px;
+  border: none;
+  background-color: var(--primary-color);
+  color: var(--light-color);
+  cursor: pointer;
+}
+.sec-01 :hover {
+  scale: 1.05;
+  transition: all 0.5s ease-in-out;
+}
+
+/* --- SECTION COUNTERS --- */
+.scale {
+  background-color: var(--primary-color);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 50px;
+  text-align: center;
+  color: var(--light-color);
+  padding: 30px 100px;
+  align-items: center;
+}
+.scale div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+.scale img {
+  width: 40px;
+}
+.scale h2 {
+  font-size: 32px;
+}
+.scale p {
+  font-size: 16px;
+}
+
+/* --- SECTION PERCENTAGES --- */
+.percentage {
+  background-color: var(--secondary-color);
+  height: 70vh;
+  margin: 30px 0;
+  padding: 50px 100px;
+}
+.percentage div {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--light-color);
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 5px;
+}
+.percentage p {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* --- FOOTER SECTIONS --- */
+footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 30px;
+  background-color: #16203b;
+  color: var(--light-color);
+  padding: 50px 100px;
+  text-align: left;
+}
+.news h2,
+.contact h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+.contact img {
+  width: 20px;
+}
+.contact p {
+  font-size: 14px;
+}
+.f1 {
+  background-color: #16203b;
+  color: var(--light-color);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 15px 100px;
+  text-align: left;
+}
+.f1 p {
+  margin-bottom: 10px;
+}
+.f1 ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  align-items: center;
+}
+.f1 a {
+  text-decoration: none;
+  color: var(--light-color);
+}
+
+@media (max-width: 1010px) {
+  header {
+    padding: 50px 40px;
+  }
+
+  .logo-text {
+    font-size: 20px;
+  }
+
+  nav a {
+    font-size: 15px;
+  }
+}
+
+/* --- MOBILE / TABLET RESPONSIVE --- */
+@media (max-width: 768px) {
+  header {
+    padding: 50px 50px;
+  }
+  .logo {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .logo img {
+    width: 50px;
+    height: 50px;
+  }
+  .logo-text {
+    font-size: 24px;
+  }
+  nav ul {
+    display: block;
+    font-size: 16px;
+    gap: 15px;
+  }
+  nav {
+    position: absolute;
+    top: -1000px;
+    right: 0;
+    width: 50vw;
+    height: 100vh;
+    background-color: red;
+  }
+
+  nav.active{
+    top: 0;
+  }
+
+  .harmburger {
+    display: block;
+    width: 30px;
+  }
+
+  .hero {
+    padding: 20px;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+  .hero p {
+    font-size: 16px;
+    padding-right: 0;
+  }
+
+  .about-us-section {
+    flex-direction: column;
+    margin: 30px 20px;
+    height: auto;
+  }
+  .about-us-img {
+    width: 100%;
+  }
+  .about-us {
+    width: 100%;
+    gap: 20px;
+  }
+  .about-us-txt {
+    font-size: 28px;
+  }
+  .about-us-note {
+    font-size: 16px;
+  }
+  .physical p,
+  .learn p {
+    font-size: 14px;
+  }
+
+  .our-project {
+    padding: 30px 0;
+  }
+  .our-project h2 {
+    font-size: 24px;
+  }
+  .our-project img {
+    width: 80%;
+    margin: 10px;
+  }
+
+  .sec-4 {
+    height: auto;
+    margin: 30px 0;
+    padding: 50px 20px;
+  }
+  .sec-4 h2 {
+    font-size: 32px;
+  }
+
+  .sec-5 {
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 20px;
+  }
+  .sec-5 div {
+    width: 100%;
+  }
+
+  .sec-01 {
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 20px;
+  }
+  .sec-01 div {
+    width: 100%;
+  }
+
+  .scale {
+    flex-direction: column;
+    gap: 40px;
+    padding: 30px 20px;
+  }
+
+  .percentage {
+    height: auto;
+    padding: 20px;
+  }
+  .percentage div {
+    margin-bottom: 10px;
+    padding: 10px;
+  }
+  .percentage p {
+    font-size: 14px;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    text-align: center;
+  }
+  .contact {
+    align-items: center;
+  }
+  .f1 {
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px 20px;
+    text-align: center;
+  }
+  .f1 ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
